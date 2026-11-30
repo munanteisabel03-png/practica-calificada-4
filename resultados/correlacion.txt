@@ -1,0 +1,20 @@
+CORRELACION DE PEARSON
+Numero de casos: 10 
+Coeficiente r: 0.9405645 
+Valor p: 5.079776e-05 
+Intervalo de confianza 95%:
+[1] 0.7624850 0.9861743
+attr(,"conf.level")
+[1] 0.95
+
+	Pearson's product-moment correlation
+
+data:  datos_completos$horas and datos_completos$puntaje
+t = 7.8333, df = 8, p-value = 5.08e-05
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.7624850 0.9861743
+sample estimates:
+      cor 
+0.9405645 
+
