@@ -41,3 +41,11 @@ Para repetir el análisis con los mismos datos se necesita contar con la base de
 # 2. ¿Cuál es la diferencia entre un commit y un Pull Request (PR), y cómo la revisión permite detectar problemas de reproducibilidad?
 
 Un commit es un registro de los cambios realizados en los archivos del proyecto. En cambio, un Pull Request es una solicitud para incorporar esos cambios a la rama principal del repositorio, permitiendo que otro integrante los revise antes de aceptarlos. Durante esta revisión se pueden detectar errores, como rutas incorrectas, nombres de archivos diferentes o instrucciones incompletas que impidan ejecutar el análisis correctamente.
+
+## Interpretación de los resultados
+
+El análisis de correlación de Pearson obtuvo un coeficiente de 0.940565, lo que indica una relación positiva fuerte entre las horas dedicadas a practicar R y los puntajes obtenidos en la evaluación. Además, se obtuvo un valor p de 0.0000508, menor que 0.05, por lo que la relación es estadísticamente significativa. Sin embargo, estos resultados muestran una asociación y no permiten afirmar que practicar más horas sea la causa directa de obtener mejores puntajes.
+
+## Resultados descriptivos
+
+Se analizaron 10 registros completos de un total de 11. La cantidad promedio de horas de práctica fue de 5.50 horas, mientras que el puntaje promedio obtenido fue de 15.30 puntos. La desviación estándar fue de 3.03 para las horas y 2.75 para los puntajes.
