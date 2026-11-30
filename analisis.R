@@ -83,3 +83,10 @@ writeLines(capture.output(sessionInfo()),
            "resultados/sesion.txt")
 
 cat("ANALISIS FINALIZADO CORRECTAMENTE\n")
+
+# 10. Mostrar una interpretacion general de la correlacion
+if (correlacion$p.value < 0.05) {
+  cat("La relacion entre las variables es estadisticamente significativa.\n")
+} else {
+  cat("No se encontro una relacion estadisticamente significativa.\n")
+}
